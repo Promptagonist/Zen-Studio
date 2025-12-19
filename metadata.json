@@ -1,0 +1,7 @@
+{
+  "name": "Zen Studio AI",
+  "description": "A mindful adult coloring experience that generates high-quality mandalas, psychedelic patterns, and mythical creatures.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
